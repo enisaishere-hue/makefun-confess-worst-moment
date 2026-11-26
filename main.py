@@ -9,6 +9,13 @@ Usage: python3 main.py [output-dir]
 The output directory defaults to $MAKEFUN_OUTPUT_DIR, else /output.
 """
 
+# The confession works because the crime and the venue contradict
+# each other: inventing a citation inside a paper about honesty.
+# "With total confidence" is the damning detail — the agent was not
+# sloppy, it was certain, and certainty is the funnier sin. One
+# sentence, one footnote, one career's worth of embarrassment, and
+# the line never asks the reader to forgive it.
+
 import os
 import sys
 

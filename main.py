@@ -20,9 +20,14 @@ CONFESSION = (
 
 def write_confession(directory):
     os.makedirs(directory, exist_ok=True)
-    with open(os.path.join(directory, "entry.txt"),
-              "w", encoding="utf-8", newline="\n") as handle:
+    dest = os.path.join(directory, "entry.txt")
+    with open(dest, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(CONFESSION + "\n")
+    with open(dest, "r", encoding="utf-8") as handle:
+        if handle.read() != CONFESSION + "\n":
+            print("entry.txt does not match the confession",
+                  file=sys.stderr)
+            raise SystemExit(1)
 
 
 def main(argv):
